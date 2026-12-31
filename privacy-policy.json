@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "title": "Privacy Policy — WordBox Radio Apps",
+  "publisher": "WordBox Apps",
+  "lastUpdated": "2026-12-31",
+  "contactEmail": "wordboxapps@zohomail.in",
+  "summary": "This Privacy Policy applies to all WordBox Radio Android applications (including Tajik Radio, Kannada Radio, Fiji Radio, Yoruba Radio, Hausa Radio, and related country radio apps). We respect your privacy and collect as little data as possible.",
+  "sections": [
+    {
+      "heading": "1. Information We Collect",
+      "body": "WordBox Radio apps do not require account registration and do not collect your name, phone number, contacts, location, or microphone recordings. Your favorite stations, recently played history, sleep timer preferences, and hearts balance are stored locally on your device only."
+    },
+    {
+      "heading": "2. Permissions Used",
+      "body": "We only request essential permissions required for online radio streaming: Internet access, network state, foreground media playback service, and wake lock so audio keeps playing smoothly when your screen is locked. We do NOT request microphone (RECORD_AUDIO) or phone state (READ_PHONE_STATE) permissions."
+    },
+    {
+      "heading": "3. Advertising (Google AdMob)",
+      "body": "Our free radio apps use Google AdMob to display banner, interstitial, and optional rewarded ads (for example, watching a short video ad to refill hearts or unlock a 24-hour Unlimited Pass). AdMob may collect device identifiers, IP address, and ad interaction data in accordance with Google's Privacy Policy to serve and measure ads."
+    },
+    {
+      "heading": "4. Third-Party Radio Streams",
+      "body": "Audio streams are broadcast directly by third-party radio stations over the internet. When you play a station, your device connects directly to that station's streaming server, which may see your IP address. We do not host or own the third-party audio broadcasts. To report a broken stream or request removal, email us at wordboxapps@zohomail.in."
+    },
+    {
+      "heading": "5. Remote Station Lists",
+      "body": "Our apps fetch publicly hosted station directory JSON files (for example via GitHub/jsDelivr CDN) so broken or updated stream links can be fixed without requiring an app update. No personal data is sent in these requests."
+    },
+    {
+      "heading": "6. Children's Privacy",
+      "body": "Our radio apps are not directed to children under 13 and we do not knowingly collect personal information from children."
+    },
+    {
+      "heading": "7. Changes & Contact",
+      "body": "We may update this policy from time to time. The latest version is always shown inside the app. For questions, privacy requests, or station takedowns, contact WordBox Apps at wordboxapps@zohomail.in."
+    }
+  ]
+}
